@@ -2,11 +2,13 @@
 
 A Python simulation showing that the average of random samples
 approaches the true expected value as the sample size grows.
-
 ## What it does
+![Coin 4000 tosses](outputs/coin_4000.gif)
+![Coin 4000 tosses](outputs/coin_4000.gif)
 - Simulates random experiments (e.g. dice rolls or coin flips)
 - Plots the running average against the true mean
 - Animates the convergence
+![Running average](outputs/running_average.png)
 
 ## Project structure
 - src/simulation.py - generates the random samples
